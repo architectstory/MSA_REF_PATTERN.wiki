@@ -359,7 +359,6 @@ public class PaymentServiceImpl implements PaymentService {
     }
 
 }
- 
 ```
 
 ## PaymentVO
@@ -376,5 +375,68 @@ public class PaymentVO {
     private int count;
     private int cost;
 }
+```
 
+## H2Repository
+``` java
+package com.samsungsds.msa.biz.payment.infrastructure;
+
+import org.springframework.data.jpa.repository.JpaRepository;
+import org.springframework.stereotype.Repository;
+
+@Repository
+public interface H2Repository extends JpaRepository<PaymentDVO, Long> {
+}
+```
+
+## PaymentDVO
+``` java
+package com.samsungsds.msa.biz.payment.infrastructure;
+
+import jakarta.persistence.*;
+import lombok.Data;
+
+@Entity
+@Table(name="TB_PAYMENT")
+@Data
+public class PaymentDVO {
+
+    @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
+    private long id;
+    private String origin;
+    private String type;
+    private int count;
+    private int cost;
+}
+```
+
+## PaymentRepositoryImpl
+``` java
+package com.samsungsds.msa.biz.payment;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+
+@SpringBootApplication(scanBasePackages = "com.samsungsds.msa")
+public class HexagonalBizPaymentApplication {
+    public static void main(String[] args){
+        SpringApplication.run(HexagonalBizPaymentApplication.class, args);
+    }
+}
+```
+
+## HexagonalBizPaymentApplication
+``` java
+package com.samsungsds.msa.biz.payment;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+
+@SpringBootApplication(scanBasePackages = "com.samsungsds.msa")
+public class HexagonalBizPaymentApplication {
+    public static void main(String[] args){
+        SpringApplication.run(HexagonalBizPaymentApplication.class, args);
+    }
+}
 ```
