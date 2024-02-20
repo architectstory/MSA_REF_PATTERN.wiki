@@ -98,6 +98,37 @@ springdoc:
     default-produces-media-type: application/json:charset=UTF-8
 ```
 
+## data.sql
+``` java
+DROP TABLE IF EXISTS TB_PAYMENT;
+CREATE TABLE TB_PAYMENT(ID INT PRIMARY KEY AUTO_INCREMENT, ORIGIN VARCHAR(255), TYPE VARCHAR(255), COUNT INT, COST INT)
+```
+
+## log4j2.xml
+```
+<?xml version="1.0" encoding="UTF-8"?>
+
+<configuration status="info">
+
+    <Appenders>
+        <!-- 콜솔 -->
+        <Console name="console" target="SYSTEM_OUT">
+            <PatternLayout pattern="%d{yyyy-MM-dd hh:mm:ss} %5p [%c] %m%n"/>
+        </Console>
+    </Appenders>
+
+    <loggers>
+        <root level="info" additivity="true">
+            <AppenderRef ref="console"/>
+        </root>
+        <Logger level="debug" name="com.samsungsds.msa">
+            <AppenderRef ref="console" />
+        </Logger>
+    </loggers>
+
+</configuration>
+```
+
 ## PaymentController
 
 ``` java
