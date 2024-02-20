@@ -108,7 +108,7 @@ dependencies {
 ```
 
 ## PaymentAggregate
-```
+``` java
 package com.samsungsds.msa.biz.payment.domain;
 
 
