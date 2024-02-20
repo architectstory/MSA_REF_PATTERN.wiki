@@ -1,1 +1,1 @@
-* [Payment 실습코드](https://github.com/architectstory/MSA_REF_PATTERN.wiki.git)
+* [Payment 실습코드](https://github.com/architectstory/MSA_REF_PATTERN/wiki/Payment-Microservice-%EC%8B%A4%EC%8A%B5%EC%BD%94%EB%93%9C)
