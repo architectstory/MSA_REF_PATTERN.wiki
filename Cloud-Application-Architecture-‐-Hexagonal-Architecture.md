@@ -37,7 +37,7 @@ dependencies {
 } 
 ```
 
-## application.yaml
+## application.yml
 ``` java
 server:
   port: 8082
