@@ -53,7 +53,7 @@ public class PaymentController {
 ```
 
 ## PaymentDTO
-```
+``` java
 package com.samsungsds.msa.biz.payment.application;
 
 import lombok.Data;
@@ -70,7 +70,7 @@ public class PaymentDTO {
 
 ## build.gradle
 
-```
+``` java
 bootJar {
     archiveFileName = 'MSA_REF_BIZ_PAYMENT.jar'
 }
