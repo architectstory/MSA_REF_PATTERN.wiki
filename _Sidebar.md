@@ -1,1 +1,1 @@
-[ㄴㄴㄴㄴ](https://github.com/architectstory/MSA_REF_PATTERN.wiki.git)
+[Payment 실습코드](https://github.com/architectstory/MSA_REF_PATTERN.wiki.git)
