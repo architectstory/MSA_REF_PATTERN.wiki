@@ -4,4 +4,4 @@
 
 * [실습코드테스트](https://github.com/architectstory/MSA_REF_PATTERN/wiki/3.%EC%8B%A4%EC%8A%B5%EC%BD%94%EB%93%9C%ED%85%8C%EC%8A%A4%ED%8A%B8)
 
-* [실습코드제출](https://github.com/architectstory/MSA_REF_PATTERN/wiki/4.%EC%8B%A4%EC%8A%B5%EC%BD%94%EB%93%9C%EC%A0%9C%EC%B6%9C/_edit)
+* [실습코드제출](https://github.com/architectstory/MSA_REF_PATTERN/wiki/4.%EC%8B%A4%EC%8A%B5%EC%BD%94%EB%93%9C%EC%A0%9C%EC%B6%9C)
