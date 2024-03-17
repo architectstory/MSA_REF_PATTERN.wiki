@@ -1,4 +1,4 @@
-* [목차](https://github.com/architectstory/MSA_REF_PATTERN/wiki/0.Table-of-Contents)
+* [Agenda](https://github.com/architectstory/MSA_REF_PATTERN/wiki/0.Table-of-Contents)
 
 * [실습환경 구성](https://github.com/architectstory/MSA_REF_PATTERN/wiki/1.%EC%8B%A4%EC%8A%B5%ED%99%98%EA%B2%BD%EA%B5%AC%EC%84%B1)
 
