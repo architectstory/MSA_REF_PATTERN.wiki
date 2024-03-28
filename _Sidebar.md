@@ -4,6 +4,8 @@
 
   - [Java 설치](https://github.com/architectstory/MSA_REF_PATTERN/wiki/1%E2%80%901.-Java)
 
+  - [Gradle 설치](https://github.com/architectstory/MSA_REF_PATTERN/wiki/1.2.-Gradle)
+
 * [실습코드 작성](https://github.com/architectstory/MSA_REF_PATTERN/wiki/2.%EC%8B%A4%EC%8A%B5%EC%BD%94%EB%93%9C)
 
 * [실습코드 검증](https://github.com/architectstory/MSA_REF_PATTERN/wiki/3.%EC%8B%A4%EC%8A%B5%EC%BD%94%EB%93%9C%ED%85%8C%EC%8A%A4%ED%8A%B8)
